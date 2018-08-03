@@ -11,5 +11,5 @@ Welcome to the hello-world wiki!
 
 # Test1
 - [x] This box is checked
-- [ ] \(Optional) This box is Czech 
+- [ ] This box is Czech 
 - [ ] This box is not checked
